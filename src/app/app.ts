@@ -1,13 +1,12 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
-import { EmployeeComponent } from './components/employee/employee'; 
+import { Employee } from './components/employee/employee';  
 
 @Component({
   selector: 'app-root',
-  standalone: true,
-  imports: [RouterOutlet, EmployeeComponent], 
+  imports: [RouterOutlet, Employee],
   templateUrl: './app.html',
-  styleUrl: './app.css',
+  styleUrl: './app.css'
 })
 export class App {
   protected readonly title = signal('frontend');

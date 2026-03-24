@@ -3,7 +3,7 @@
   "version": 1,
   "cli": {
     "packageManager": "npm",
-    "analytics": "47d40067-3888-456a-8a31-0a2ae97a014c"
+    "analytics": "1b1fba08-8be5-43c8-9095-d3cc3ae783ae"
   },
   "newProjectRoot": "projects",
   "projects": {
@@ -26,8 +26,8 @@
               }
             ],
             "styles": [
-              "node_modules/bootstrap/dist/css/bootstrap.min.css",
-              "src/styles.css" 
+              "src/styles.css",
+              "bootswatch/dist/Materia/bootstrap.min.css"
             ]
           },
           "configurations": {
